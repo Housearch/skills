@@ -1,10 +1,12 @@
-"""Build the skill files for the ClawHub and Claude directory packages."""
+"""Build the skill files for the Housearch distribution packages."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = Path("housearch-3d-tours/SKILL.md")
 SOURCE = ROOT / "skills" / SKILL
 PACKAGES = {
+    "skillsdirectory": ROOT / "distributions/skillsdirectory" / SKILL,
+    "tessl": ROOT / "distributions/tessl" / SKILL,
     "clawhub": ROOT / "distributions/clawhub" / SKILL,
     "claude_directory": ROOT / "plugins/housearch-3d/skills" / SKILL,
 }
