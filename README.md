@@ -15,3 +15,9 @@ npx skills add Housearch/skills --skill housearch-3d-tours
 - “My tour is ready. Help me write a short message with the viewing link for a buyer.”
 
 Ready to capture? Open [Housearch 3D](https://housearch.com/3d/) for the app and a walkthrough.
+
+## Store packages
+
+Edit the skill in `skills/housearch-3d-tours/SKILL.md`, then run `python3 scripts/build_store_packages.py` and commit the resulting files. The [ClawHub skill](distributions/clawhub/housearch-3d-tours) and [Claude plugin](plugins/housearch-3d) use the same instructions. Submit the plugin folder from this repository in the Claude directory portal. The standalone skill installs using the command above.
+
+Housearch entry links identify the distribution using `skills_sh`, `clawhub`, or `claude_directory`. Landing and workspace links use `utm_source`; mobile app links use the AppsFlyer media source (`pid`). These values identify the package that supplied the link. Attributing a finished tour also requires the service to associate a capture with that source.

@@ -1,0 +1,12 @@
+{
+  "name": "housearch-skills",
+  "owner": { "name": "Housearch" },
+  "metadata": { "description": "Housearch skills for creating and sharing virtual property tours." },
+  "plugins": [
+    {
+      "name": "housearch-3d",
+      "source": "./plugins/housearch-3d",
+      "description": "Prepare, capture, and share a 3D property tour with Housearch."
+    }
+  ]
+}
