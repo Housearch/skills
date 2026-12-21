@@ -14,7 +14,7 @@ npx skills add Housearch/skills --skill housearch-3d-tours
 - “I uploaded a capture on my phone. Where can I find it on my laptop?”
 - “My tour is ready. Help me write a short message with the viewing link for a buyer.”
 
-Ready to capture? Open [Housearch 3D](https://housearch.com/3d/) for the app and a walkthrough.
+Ready to capture? Open [Housearch 3D](https://housearch3d.com/) for the app and a walkthrough.
 
 ## Store packages
 

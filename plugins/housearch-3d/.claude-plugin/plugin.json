@@ -1,9 +1,9 @@
 {
   "name": "housearch-3d",
   "description": "Prepare a property for a phone capture, create a Housearch 3D tour, and share the finished tour with buyers or renters.",
-  "version": "1.0.0",
-  "author": { "name": "Housearch", "url": "https://housearch.com/3d/" },
-  "homepage": "https://housearch.com/3d/",
+  "version": "1.0.1",
+  "author": { "name": "Housearch", "url": "https://housearch3d.com/" },
+  "homepage": "https://housearch3d.com/",
   "repository": "https://github.com/Housearch/skills",
   "license": "SEE LICENSE IN LICENSE"
 }
